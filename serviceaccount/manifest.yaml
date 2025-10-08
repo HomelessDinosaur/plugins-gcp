@@ -1,9 +1,7 @@
 name: service-account
 display_name: Service Account
-type: identity
 description: "Creates service accounts for GCP resource authentication"
 icon: ./icon.svg
-identity_type: gcp:iam:service_account
 deployment:
   # NOTE: // is required to reference a sub-path of repository for terraform modules
   terraform: ./module

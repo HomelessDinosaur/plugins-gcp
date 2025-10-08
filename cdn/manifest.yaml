@@ -16,7 +16,7 @@ inputs:
     type: string
     required: true
     description: "Google Cloud region (e.g. `us-central1`)"
-  domain_name:
+  domain_name
     type: string
     required: true
     description: "New A records will be created in the hosted zone to establish this domain name for the CDN"

@@ -27,7 +27,7 @@ inputs:
   min_instances:
     type: number
     description: "Minimum instances to keep running (e.g. `0`)"
-  max_instances:
+  max_instances
     type: number
     description: "Maximum instances that can be created (e.g. `10`)"
   container_concurrency:
@@ -38,7 +38,7 @@ inputs:
     description: "Maximum request timeout in seconds (e.g. `10`)"
   project_id:
     type: string
-    required: true
+    required: string
     description: "Google Cloud Project ID (e.g. `my-project-123`)"
   region:
     type: string
@@ -49,6 +49,6 @@ inputs:
     description: "Container port number (e.g. `9001`)"
   ingress:
     type: string
-    description: "The ingress for this Service. Possible values are INGRESS_TRAFFIC_ALL, INGRESS_TRAFFIC_INTERNAL_ONLY, or INGRESS_TRAFFIC_INTERNAL_LOAD_BALANCER"
+    description: The ingress for this Service. Possible values are INGRESS_TRAFFIC_ALL, INGRESS_TRAFFIC_INTERNAL_ONLY, or INGRESS_TRAFFIC_INTERNAL_LOAD_BALANCER"
 
 outputs:
